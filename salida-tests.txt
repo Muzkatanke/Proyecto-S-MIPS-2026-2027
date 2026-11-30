@@ -1,3 +1,4 @@
+Ejecutando 18 programas en la placa...
 OK    programs\arithmetic.asm  (6634 ciclos)
 OK    programs\array_sum.asm  (950 ciclos)
 OK    programs\branches.asm  (944 ciclos)
